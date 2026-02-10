@@ -6,6 +6,8 @@ Gercek bir ZVT odeme terminalini simule eden saf Kotlin/JVM uygulamasi. Gercek b
 
 **Gercek donanim olmadan** ZVT ECR istemcinizi gelistirin ve test edin.
 
+<img src="https://raw.githubusercontent.com/kaplanerkan/kotlin-zvt-library/main/screenshots/09_simulator_mode.png" width="300"/>
+
 ## Hizli Baslangic
 
 ```bash

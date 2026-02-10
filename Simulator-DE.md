@@ -6,6 +6,8 @@ Eine reine Kotlin/JVM-Anwendung, die ein ZVT-Zahlungsterminal simuliert. Verhael
 
 Entwickeln und testen Sie Ihren ZVT-ECR-Client **ohne echte Hardware**.
 
+<img src="https://raw.githubusercontent.com/kaplanerkan/kotlin-zvt-library/main/screenshots/09_simulator_mode.png" width="300"/>
+
 ## Schnellstart
 
 ```bash
